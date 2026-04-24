@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>To. 하연</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&family=Gaegu:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app" aria-label="하연에게 보내는 편지">
+    <section class="stage stage-box" id="stage-box">
+      <button class="gift" id="gift" aria-label="선물 상자 열기">
+        <div class="gift__shadow"></div>
+        <div class="gift__body">
+          <div class="gift__body-shine"></div>
+          <div class="gift__band-v"></div>
+        </div>
+        <div class="gift__lid">
+          <div class="gift__lid-shine"></div>
+          <div class="gift__band-h"></div>
+        </div>
+        <svg class="gift__bow" viewBox="0 0 140 92" aria-hidden="true">
+          <defs>
+            <linearGradient id="ribbonGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#fff6d6"/>
+              <stop offset="45%" stop-color="#f4d97a"/>
+              <stop offset="100%" stop-color="#b6862d"/>
+            </linearGradient>
+            <linearGradient id="ribbonSheen" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="rgba(255,255,255,0.55)"/>
+              <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+            </linearGradient>
+            <linearGradient id="knotGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#ffe899"/>
+              <stop offset="100%" stop-color="#a87a23"/>
+            </linearGradient>
+            <radialGradient id="loopShade" cx="50%" cy="50%" r="55%">
+              <stop offset="55%" stop-color="rgba(140,100,20,0)"/>
+              <stop offset="100%" stop-color="rgba(80,50,10,0.35)"/>
+            </radialGradient>
+          </defs>
+          <g class="bow__tails">
+            <path d="M62,58 C56,70 52,82 46,90 L58,82 L66,74 Z" fill="url(#ribbonGrad)" stroke="#8e6722" stroke-width="0.6" stroke-linejoin="round"/>
+            <path d="M78,58 C84,70 88,82 94,90 L82,82 L74,74 Z" fill="url(#ribbonGrad)" stroke="#8e6722" stroke-width="0.6" stroke-linejoin="round"/>
+          </g>
+          <g class="bow__loops">
+            <path d="M70,50 C50,32 22,30 16,48 C12,62 34,62 52,58 C62,56 70,52 70,50 Z" fill="url(#ribbonGrad)" stroke="#8e6722" stroke-width="0.7" stroke-linejoin="round"/>
+            <path d="M70,50 C90,32 118,30 124,48 C128,62 106,62 88,58 C78,56 70,52 70,50 Z" fill="url(#ribbonGrad)" stroke="#8e6722" stroke-width="0.7" stroke-linejoin="round"/>
+            <path d="M70,50 C50,32 22,30 16,48 C12,62 34,62 52,58 C62,56 70,52 70,50 Z" fill="url(#loopShade)"/>
+            <path d="M70,50 C90,32 118,30 124,48 C128,62 106,62 88,58 C78,56 70,52 70,50 Z" fill="url(#loopShade)"/>
+            <path d="M22,40 C36,36 54,42 64,48" fill="none" stroke="url(#ribbonSheen)" stroke-width="2" stroke-linecap="round"/>
+            <path d="M118,40 C104,36 86,42 76,48" fill="none" stroke="url(#ribbonSheen)" stroke-width="2" stroke-linecap="round"/>
+          </g>
+          <g class="bow__knot">
+            <rect x="60" y="40" width="20" height="24" rx="5" fill="url(#knotGrad)" stroke="#8e6722" stroke-width="0.7"/>
+            <path d="M62,42 Q70,44 78,42" stroke="rgba(255,255,255,0.55)" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+          </g>
+        </svg>
+      </button>
+      <p class="hint" id="hint">탭하여 열어주세요</p>
+    </section>
+
+    <section class="stage stage-letter" id="stage-letter" aria-hidden="true">
+      <article class="parchment" id="parchment">
+        <div class="parchment__inner">
+          <h1 class="letter__salutation" id="letter-salutation"></h1>
+          <div class="letter__body" id="letter-body"></div>
+          <p class="letter__signature" id="letter-signature"></p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <script src="letter.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
